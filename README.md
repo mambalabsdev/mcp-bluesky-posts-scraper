@@ -85,6 +85,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `until_date` | string | no | Only posts before this date, such as 2026-11-01. |
 | `language` | string | no | Language code such as en or de. Used for queries. Reads the language the post's author set. |
 | `max_posts_per_source` | number | no | Per query or account, up to 2000. Default 100. A search with no app password stops at about 100. |
+| `include_author_stats` | boolean | no | Default false. Adds the author's followers, following, posts, and account creation date to every row. No extra charge. |
 | `include_replies` | boolean | no | yes or no. Default no. Reads the replies under each post found. Each reply is a charged row. |
 | `max_replies_per_post` | number | no | Up to 200. Default 20. |
 | `include_account_replies` | boolean | no | yes or no. Default no. Used for accounts. |

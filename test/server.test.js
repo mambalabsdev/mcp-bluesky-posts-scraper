@@ -16,7 +16,7 @@ const ACTOR_REQUIRED = [];
 // Every input the live actor exposes to a buyer must be exposed by the tool.
 // Hidden schema fields are excluded by rule: source_tag is the landing page
 // attribution tag the actor sets for itself, not something a caller supplies.
-const ACTOR_INPUTS = ["authors","bluesky_app_password","bluesky_handle","include_account_replies","include_replies","include_reposts","language","max_charge_usd","max_posts_per_source","max_replies_per_post","post_urls","queries","since_date","sort","until_date"];
+const ACTOR_INPUTS = ["authors","bluesky_app_password","bluesky_handle","include_account_replies","include_author_stats","include_replies","include_reposts","language","max_charge_usd","max_posts_per_source","max_replies_per_post","post_urls","queries","since_date","sort","until_date"];
 // The actor takes no key of any kind.
 
 // Speak MCP over stdio to the built server and return the tools/list result.

@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get Bluesky posts",
     description:
-      "Search public Bluesky posts by keyword, read an account's posts, or read a post and its replies. Returns exact like, reply, repost, and quote counts, dates, hashtags, links, and images. No login. Pay per event on Apify.",
+      "Search public Bluesky posts by keyword, read an account's posts, or read a post and its replies. Returns exact like, reply, repost, and quote counts, dates, hashtags, links, and images, and with include_author_stats the author's followers, following, posts, and account age. No login. Pay per event on Apify.",
     annotations: {
       title: "Get Bluesky posts",
       readOnlyHint: false,
@@ -228,6 +228,7 @@ server.registerTool(
       until_date: z.string().optional().describe("Only posts before this date, such as 2026-11-01."),
       language: z.string().optional().describe("Language code such as en or de. Used for queries. Reads the language the post's author set."),
       max_posts_per_source: z.number().optional().describe("Per query or account, up to 2000. Default 100. A search with no app password stops at about 100."),
+      include_author_stats: z.boolean().optional().describe("Default false. Adds author_followers, author_following, author_posts, and author_created_at to every row from Bluesky's public profile API. No extra charge."),
       include_replies: z.boolean().optional().describe("yes or no. Default no. Reads the replies under each post found. Each reply is a charged row."),
       max_replies_per_post: z.number().optional().describe("Up to 200. Default 20."),
       include_account_replies: z.boolean().optional().describe("yes or no. Default no. Used for accounts."),
